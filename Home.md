@@ -1,4 +1,4 @@
-![](https://fr.wikipedia.org/wiki/Fichier:The_Tetris_Company_Logo.png)
+![](https://upload.wikimedia.org/wikipedia/fr/d/d4/The_Tetris_Company_Logo.png)
 
 Welcome to the Jeu-de-Plateau wiki! <br/>
 <br/>
